@@ -1,0 +1,20 @@
+{
+  "honeypot": {
+    "port": 2222,
+    "listen_address": "127.0.0.1",
+    "max_workers": 10,
+    "timeout_seconds": 10
+  },
+  "logging": {
+    "format": "json",
+    "directory": "logs",
+    "json_file": "honeypot_logs.json",
+    "csv_file": "honeypot_logs.csv"
+  },
+  "security": {
+    "allow_remote": false,
+    "bind_localhost_only": true,
+    "reject_all_auth": true,
+    "never_grant_shell": true
+  }
+}
